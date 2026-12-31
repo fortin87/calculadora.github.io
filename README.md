@@ -1,5 +1,3 @@
-# calculadora.github.io
-calculadora de cuotas nave
 <!DOCTYPE html>
 <html lang="es">
 <head>
